@@ -2,7 +2,7 @@
 .study-grid > :first-child { grid-column: span 5; }
 .study-grid > :last-child { grid-column: span 7; }
 .study-grid .intro-line { max-width: 29ch; margin: 24px 0 16px; }
-.study { border-bottom: 1px solid var(--line); }
+.study { border-bottom: 1px solid var(--line); transition: color .22s, background-color .22s; }
 .study h3 { margin: 0; }
 .study button {
   display: flex; align-items: center; width: 100%; padding: clamp(18px, 2.7svh, 36px) 24px;
@@ -22,7 +22,7 @@
 .year-list button {
   position: relative; display: flex; align-items: center; justify-content: space-between; width: 100%;
   font-size: clamp(70px, min(9vw, 14svh), 172px); letter-spacing: -.066em; font-weight: 640; line-height: 1.16;
-  color: #7a7871;
+  color: #7a7871; transition: color .25s;
 }
 .year-list button span { font: 400 14px var(--font-mono); text-transform: uppercase; letter-spacing: .08em; color: #494945; }
 .year-list button::before { content: ""; position: absolute; left: calc(-8.6956% - 6px); width: 12px; height: 12px; border-radius: 50%; background: currentColor; }
