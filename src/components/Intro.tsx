@@ -4,7 +4,7 @@ import { person } from '../data/portfolio'
 
 const poster = '/assets/character/poster.webp'
 type Status = 'idle' | 'playing' | 'paused' | 'ended' | 'error'
-const labels = { idle: 'Hear Ashok', playing: 'Pause intro', paused: 'Resume intro', ended: 'Replay intro', error: 'Retry intro' }
+const labels = { idle: 'Play intro', playing: 'Pause intro', paused: 'Resume intro', ended: 'Replay intro', error: 'Retry intro' }
 
 // The two halves share a decoder, timestamp and audio track, so even a
 // dropped frame can't separate the moving portrait from its silhouette.
@@ -56,9 +56,9 @@ export function Intro() {
   useEffect(() => {
     const film = video.current!
     const observer = new IntersectionObserver(([view]) => {
-      if (!view.isIntersecting) film.pause()
+      if (!view.isIntersecting && !film.paused) film.pause()
     })
-    observer.observe(portrait.current!)
+    observer.observe(portrait.current!.parentElement!)
     return () => observer.disconnect()
   }, [])
 

@@ -51,11 +51,11 @@ function animateHome() {
   })
   rise('.skill-detail')
   rise('.projects', { y: 46, duration: .9 })
-  rise('.study', { y: 22, stagger: .085 })
-  rise('#timeline-detail')
-  rise('.year-list button', { y: 22, stagger: .1 })
+  rise('.study', { y: 34, opacity: .08, stagger: .1, duration: .8 })
+  rise('#timeline-detail', { y: 42, duration: .85 })
+  rise('.year-list', { y: 20, opacity: .7, duration: .65 })
   for (const [index, card] of document.querySelectorAll('.metric').entries()) {
-    rise(card, { y: 42, delay: index * .08 })
+    rise(card, { y: 58, scale: .94, opacity: .12, delay: index * .11, duration: .9 })
   }
   for (const text of document.querySelectorAll<HTMLElement>('[data-total]')) {
     const count = { n: 0 }

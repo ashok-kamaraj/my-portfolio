@@ -14,7 +14,7 @@ export function Hero() {
         <Intro />
         <div className="role">
           <p className="eyebrow">{person.name}</p>
-          <h1 id="hero-h" data-enter-whole="">Full Stack<br />Developer<span>.</span></h1>
+          <h1 id="hero-h" data-enter-whole="">Full Stack<br />Developer</h1>
           <p className="role-note">{person.interests}</p>
         </div>
         <a className="btn btn--primary see-work" href="#work">See my work <ArrowDownRight size={19} /></a>

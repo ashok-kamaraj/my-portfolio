@@ -106,6 +106,7 @@
 [data-group="Languages"] { --family: #252838; --text: #fff; }
 [data-group="Frontend"] { --family: #444858; --text: #fff; }
 [data-group="Backend"] { --family: #686862; --text: #fff; }
+[data-group="Mobile"] { --family: #505a62; --text: #fff; }
 [data-group="AI"] { --family: #d1c8b7; }
 [data-group="Tools"] { --family: #dce0d2; }
 [data-group="Testing"] { --family: #e8e3d5; }
@@ -168,7 +169,8 @@
   .element span:last-child { font-size: clamp(11px, 3.1vw, 13px); }
   .families { display: grid; grid-template-columns: repeat(3, 1fr); margin: 22px 0 16px; }
   .families button { justify-content: center; padding: 0 6px; font-size: 13px; gap: 6px; }
-  .skill-detail { gap: 16px; padding: 16px; min-height: 122px; }
+  .skill-detail { gap: 16px; padding: 16px; min-height: 122px; overflow: hidden; }
   .skill-detail .tool-icon, .tool-icon > * { width: 42px; height: 42px; }
   .skill-detail p { font-size: 15px; }
+  .skill-detail > div:last-child { min-width: 0; overflow-wrap: anywhere; }
 }
