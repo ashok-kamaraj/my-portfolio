@@ -13,7 +13,7 @@ function Badge() {
         <span className="badge-face front" aria-hidden={back}>
           <span className="badge-band"><span className="monogram">{person.initials}</span>Developer ID<ScanFace size={23} /></span>
           <span className="badge-photo">
-            <img alt="" loading="lazy" src="/assets/character/poster.webp" width="576" height="1280" />
+            <img alt="" loading="lazy" src="/assets/character/editted-photo.png" width="576" height="1280" />
           </span>
           <strong>{person.name}</strong>
           <span>{person.role}</span>
