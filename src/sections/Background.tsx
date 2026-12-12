@@ -107,7 +107,10 @@ export function Contact() {
       <div className="closing__cta close--type">
         <SectionTitle index="07" label="Contact">Let’s <em>talk.</em></SectionTitle>
         <p>{person.contactText}</p>
-        <a href={person.contact} className="btn btn--primary btn--xl">Email me <ArrowUpRight /></a>
+        <a href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(person.email)}`}
+          target="_blank" rel="noopener noreferrer" className="btn btn--primary btn--xl">
+          Email me <ArrowUpRight />
+        </a>
       </div>
       <div className="end">
         <div className="end-links">
