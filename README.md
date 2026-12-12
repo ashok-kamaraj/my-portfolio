@@ -12,7 +12,7 @@ Edit [portfolio.json](src/data/portfolio.json) for the personal introduction, co
 
 The project descriptions and figures use the [public profile](https://github.com/ashok-kamaraj), [chatbot source and tests](https://github.com/ashok-kamaraj/ai-engineering-roadmap/tree/main/section-01-llm-and-rag/project-01-ai-chatbot) and [engineering notes](https://github.com/ashok-kamaraj/ai-engineering-roadmap/blob/main/docs/project-01-ai-chatbot-concepts.md). The profile and counts are a snapshot. Update these when the source material changes.
 
-The résumé supplied the experience, education, personal contact details and banking projects. Contact uses the email address in `person.contact`. Set the canonical and absolute share URLs in `index.html` after choosing a host.
+The résumé supplied the experience, education, personal contact details and banking projects. The main contact button opens Gmail in a browser with `person.email` in the recipient field. The visible address uses `person.contact` as a mail-app link. Set the canonical and absolute share URLs in `index.html` after choosing a host.
 
 ## Intro film
 

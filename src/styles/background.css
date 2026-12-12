@@ -99,6 +99,8 @@ footer#contact > .wrap { display: flex; flex-direction: column; justify-content:
 #contact .section-label i { background: #ffffff4d; }
 #contact .closing__cta p { color: inherit; margin: 28px 0 24px; font-size: clamp(18px, 1.55vw, 26px); }
 #contact .btn { width: auto; font-size: 20px; height: 60px; gap: 24px; padding-inline: 28px; }
+#contact .contact-address { display: block; width: fit-content; margin-top: 18px; text-decoration: underline; text-underline-offset: 4px; font-size: 17px; }
+#contact .contact-address:hover { color: #d9cba6; }
 .end-links, .credits-row { display: flex; align-items: center; gap: 40px; justify-content: space-between; }
 .end-links > span { font-weight: 550; font-size: clamp(24px, 3vw, 52px); letter-spacing: -.04em; margin-right: auto; }
 .credits-row { padding-top: 24px; margin-top: 30px; border-top: 1px solid #ffffff36; color: #cfcec9; font-size: 14px; }
