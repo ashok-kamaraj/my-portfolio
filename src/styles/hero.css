@@ -1,7 +1,6 @@
 /* Header */
-.nav { background: var(--p-bg); border: 0; transition: background-color .25s; }
-.nav:is([data-section=about], [data-section=work], [data-section=experience]) { background: #ebe7da; }
-.nav[data-dark=true] { background: var(--p-ink); }
+.nav { background: var(--p-bg); border: 0; transition: background-color .45s; }
+.nav[data-raised=true] { background-color: transparent; pointer-events: none; }
 .nav .nav__bar { justify-content: space-between; gap: 16px; }
 .nav__bar > * { pointer-events: auto; }
 .nav .nav__logo { gap: 12px; letter-spacing: -.045em; font-size: 19px; font-weight: 600; }
@@ -28,7 +27,7 @@
   padding: 4px;
   margin-right: -4px;
   border-radius: 40px;
-  transition: background-color .3s, box-shadow .3s;
+  transition: background-color .35s, box-shadow .35s;
 }
 .nav[data-raised=true] .site-index {
   background: var(--p-surface);

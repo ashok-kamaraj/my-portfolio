@@ -9,7 +9,6 @@ import { Learning, Experience, Achievements, Contact } from './sections/Backgrou
 import { usePortfolioMotion } from './motion'
 
 function Home() {
-  usePortfolioMotion()
   useEffect(() => {
     // These modules live in public/ and must run after React mounts the page.
     for (const url of ['/assets/motion/motion.js', '/assets/moments/moments.js']) {
@@ -36,6 +35,7 @@ function Home() {
 }
 
 export function App() {
+  usePortfolioMotion()
   return <Routes>
     <Route path="/" element={<Home />} />
     <Route path="/index.html" element={<Home />} />

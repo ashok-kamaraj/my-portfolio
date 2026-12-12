@@ -26,6 +26,10 @@ npm run prepare:intro -- "path/to/final.mp4"
 
 This overwrites the two web assets. The mask is tuned for the supplied recording and its framing. For a different video, adjust [prepare-intro.mjs](scripts/prepare-intro.mjs) and review the silhouette in motion. Keep the original master outside the public directory.
 
+## Motion
+
+[motion.ts](src/motion.ts) controls wheel smoothing, section entrances, the ID swing and the counters. Touch scrolling stays native. The two straps meet at the pivot above the card. [About.tsx](src/sections/About.tsx) tracks the pointer and [identity.css](src/styles/identity.css) handles the tilt and flip independently. The ID uses `public/assets/character/editted-photo.png`. Keep `poster.webp` for the intro and portfolio preview.
+
 ## Checks
 
 Use the menu and direct links on narrow and wide screens. Check play, pause, replay, the ID flip, skill selection and category filters. Check the project panels, all case-study URLs, learning rows and the date selector with a keyboard. Repeat with reduced motion enabled.
