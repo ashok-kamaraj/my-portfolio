@@ -1,1 +1,33 @@
-# my-portfolio
+# Ashok Kamaraj’s portfolio
+
+The site uses React, TypeScript, Vite, Tailwind CSS, GSAP, Lenis and Motion. The build writes the home page and each case study as static HTML, then React adds the interactions.
+
+## Local development
+
+Use Node 22.12 or later. Run `npm ci` and `npm run dev`. Run `npm run build` for a production build in `dist/` and `npm run preview` to serve that build locally. The site expects to be served from a domain root over HTTP or HTTPS.
+
+## Content
+
+Edit [the portfolio data](src/data/portfolio.ts) for the personal introduction, skills, project descriptions, learning topics, timeline, achievements and links. The skill list includes the tools used to implement this website. A project also needs a matching visual in [Work.tsx](src/sections/Work.tsx).
+
+The project descriptions and figures use the [public profile](https://github.com/ashok-kamaraj), [chatbot source and tests](https://github.com/ashok-kamaraj/ai-engineering-roadmap/tree/main/section-01-llm-and-rag/project-01-ai-chatbot) and [engineering notes](https://github.com/ashok-kamaraj/ai-engineering-roadmap/blob/main/docs/project-01-ai-chatbot-concepts.md). The profile and counts are a snapshot. Update these when the source material changes.
+
+Contact opens a public GitHub issue. Change `person.contact` and the accompanying text in [Background.tsx](src/sections/Background.tsx) together if adding a private contact channel. Set the canonical and absolute share URLs in `index.html` after choosing a host.
+
+## Intro film
+
+The web files in `public/assets/character/` are ready to use. The poster is a still from the supplied film. The MP4 stores the character on the left and a matching grayscale mask on the right. [Intro.tsx](src/components/Intro.tsx) composites them during playback. The sound and picture use the same video clock. Speech starts only on request.
+
+To rebuild the film from the original black-background, 1080 × 1920, 24 fps recording, install FFmpeg with libx264 and libwebp, put it on PATH or set the FFMPEG environment variable to its executable, then run
+
+```sh
+npm run prepare:intro -- "path/to/final.mp4"
+```
+
+This overwrites the two web assets. The mask is tuned for the supplied recording and its framing. For a different video, adjust [prepare-intro.mjs](scripts/prepare-intro.mjs) and review the silhouette in motion. Keep the original master outside the public directory.
+
+## Checks
+
+Use the menu and direct links on narrow and wide screens. Check play, pause, replay, the ID flip, skill selection and category filters. Check the project panels, all case-study URLs, learning rows and the date selector with a keyboard. Repeat with reduced motion enabled.
+
+Tool marks are stored locally with [their attributions](public/assets/icons/icons-credits.json). The page uses the supplied design skill’s base CSS, motion layer and two scroll effects.
