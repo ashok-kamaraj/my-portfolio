@@ -1,0 +1,432 @@
+{
+  "person": {
+    "name": "Ashok Kamaraj",
+    "firstName": "Ashok",
+    "initials": "AK",
+    "role": "Full Stack Developer",
+    "interests": "React · Spring Boot · Kotlin Multiplatform",
+    "speech": "Hi, I’m Ashok. I’m a full-stack developer. I build responsive web applications, interactive websites, and AI-powered platforms.",
+    "about": "I build production React frontends, Android and Kotlin Multiplatform SDKs, and Spring Boot services. I lead a team of three engineers and have delivered banking platforms used by ten clients.",
+    "github": "https://github.com/ashok-kamaraj",
+    "contact": "mailto:darks.ashok91@gmail.com",
+    "facts": [
+      [
+        "Experience",
+        "12 years in IT"
+      ],
+      [
+        "Current role",
+        "Team Lead at Ektar"
+      ],
+      [
+        "Specialties",
+        "React, Spring Boot, Kotlin"
+      ],
+      [
+        "Location",
+        "Chennai, India"
+      ]
+    ],
+    "location": "Chennai, Tamil Nadu, India",
+    "email": "darks.ashok91@gmail.com",
+    "phone": "+91 99446 60504",
+    "linkedin": "https://www.linkedin.com/in/ashok-fullstackdeveloper",
+    "contactText": "Have a project in mind? Email me or connect on LinkedIn."
+  },
+  "navigation": [
+    [
+      "about",
+      "About"
+    ],
+    [
+      "skills",
+      "Skills"
+    ],
+    [
+      "work",
+      "Work"
+    ],
+    [
+      "learning",
+      "Learning"
+    ],
+    [
+      "experience",
+      "Experience"
+    ],
+    [
+      "achievements",
+      "Achievements"
+    ],
+    [
+      "contact",
+      "Contact"
+    ]
+  ],
+  "groups": [
+    "Languages",
+    "Frontend",
+    "Backend",
+    "Mobile",
+    "AI",
+    "Tools",
+    "Testing"
+  ],
+  "skills": [
+    {
+      "row": 1,
+      "column": 1,
+      "group": "Languages",
+      "symbol": "Kt",
+      "name": "Kotlin",
+      "detail": "Android and Kotlin Multiplatform development."
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "group": "Languages",
+      "symbol": "Jv",
+      "name": "Java",
+      "detail": "Java 21 and Spring Boot microservices.",
+      "icon": "java"
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "group": "Languages",
+      "symbol": "Js",
+      "name": "JavaScript",
+      "detail": "React and web applications.",
+      "icon": "javascript"
+    },
+    {
+      "row": 1,
+      "column": 4,
+      "group": "Languages",
+      "symbol": "Ts",
+      "name": "TypeScript",
+      "detail": "Typed React and React Native applications.",
+      "icon": "typescript"
+    },
+    {
+      "row": 1,
+      "column": 5,
+      "group": "Frontend",
+      "symbol": "Re",
+      "name": "React",
+      "detail": "Production customer portals and financial offers pages.",
+      "icon": "react"
+    },
+    {
+      "row": 1,
+      "column": 6,
+      "group": "Frontend",
+      "symbol": "Rx",
+      "name": "Redux Toolkit",
+      "detail": "State management in the credit card offers frontend."
+    },
+    {
+      "row": 1,
+      "column": 7,
+      "group": "Frontend",
+      "symbol": "Rr",
+      "name": "React Router",
+      "detail": "Navigation across React applications.",
+      "icon": "react-router"
+    },
+    {
+      "row": 1,
+      "column": 8,
+      "group": "Frontend",
+      "symbol": "Tw",
+      "name": "Tailwind",
+      "detail": "Styling responsive interfaces.",
+      "icon": "tailwindcss"
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "group": "Mobile",
+      "symbol": "An",
+      "name": "Android",
+      "detail": "Native SDKs, biometrics, and mobile applications."
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "group": "Mobile",
+      "symbol": "Km",
+      "name": "Kotlin Multiplatform",
+      "detail": "Shared Android, iOS and JavaScript SDK logic."
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "group": "Mobile",
+      "symbol": "Rn",
+      "name": "React Native",
+      "detail": "Cross-platform SDKs and mock banking demos.",
+      "icon": "react"
+    },
+    {
+      "row": 2,
+      "column": 4,
+      "group": "Backend",
+      "symbol": "Sb",
+      "name": "Spring Boot",
+      "detail": "Java microservices for MFA and offers."
+    },
+    {
+      "row": 2,
+      "column": 5,
+      "group": "Backend",
+      "symbol": "Mc",
+      "name": "Microservices",
+      "detail": "Service architecture for financial platforms."
+    },
+    {
+      "row": 2,
+      "column": 6,
+      "group": "Backend",
+      "symbol": "Ka",
+      "name": "Keycloak",
+      "detail": "Identity and access management."
+    },
+    {
+      "row": 2,
+      "column": 7,
+      "group": "Backend",
+      "symbol": "Mg",
+      "name": "MongoDB",
+      "detail": "Data storage for banking and offer services.",
+      "icon": ""
+    },
+    {
+      "row": 2,
+      "column": 8,
+      "group": "Backend",
+      "symbol": "Rd",
+      "name": "Redis",
+      "detail": "Fast state and authentication workloads.",
+      "icon": ""
+    },
+    {
+      "row": 3,
+      "column": 1,
+      "group": "Backend",
+      "symbol": "Fa",
+      "name": "FastAPI",
+      "detail": "API for my public AI chatbot.",
+      "icon": "fastapi-icon"
+    },
+    {
+      "row": 3,
+      "column": 2,
+      "group": "AI",
+      "symbol": "Cl",
+      "name": "Claude",
+      "detail": "Language model used in my public chatbot.",
+      "icon": "claude"
+    },
+    {
+      "row": 3,
+      "column": 3,
+      "group": "AI",
+      "symbol": "Ag",
+      "name": "Agentic AI",
+      "detail": "Current area of study."
+    },
+    {
+      "row": 3,
+      "column": 4,
+      "group": "Tools",
+      "symbol": "Gt",
+      "name": "Git",
+      "detail": "Version control for production and personal work.",
+      "icon": "git-icon"
+    },
+    {
+      "row": 3,
+      "column": 5,
+      "group": "Tools",
+      "symbol": "Gh",
+      "name": "GitHub",
+      "detail": "Public project source and documentation.",
+      "icon": "github"
+    },
+    {
+      "row": 3,
+      "column": 6,
+      "group": "Tools",
+      "symbol": "Ci",
+      "name": "GitHub Actions",
+      "detail": "Continuous integration and delivery.",
+      "icon": "github"
+    },
+    {
+      "row": 3,
+      "column": 7,
+      "group": "Testing",
+      "symbol": "Js",
+      "name": "Jest",
+      "detail": "Tests for React and JavaScript applications."
+    },
+    {
+      "row": 3,
+      "column": 8,
+      "group": "Testing",
+      "symbol": "Ju",
+      "name": "JUnit",
+      "detail": "Tests for Java services."
+    }
+  ],
+  "projects": [
+    {
+      "slug": "ekshield",
+      "name": "ekShield",
+      "category": "Banking · MFA · React",
+      "intro": "Enterprise authentication and device binding across mobile SDKs, a Spring Boot backend, and a React customer portal.",
+      "stack": [
+        "React",
+        "Java 21",
+        "Spring Boot",
+        "Keycloak"
+      ],
+      "href": "https://www.linkedin.com/in/ashok-fullstackdeveloper",
+      "challenge": "Banks need secure authentication across apps and devices with clear transaction visibility.",
+      "approach": "I led the platform work across native SDKs and backend services, and built the React portal for MFA transactions, device attestation, and user journeys.",
+      "result": "The platform was adopted by ten banking clients."
+    },
+    {
+      "slug": "eksell",
+      "name": "ekSell",
+      "category": "Fintech · React · Kotlin Multiplatform",
+      "intro": "A financial offers platform with React application flows, shared mobile SDKs, and Spring Boot services.",
+      "stack": [
+        "React",
+        "Redux Toolkit",
+        "Kotlin Multiplatform",
+        "Spring Boot"
+      ],
+      "href": "https://www.linkedin.com/in/ashok-fullstackdeveloper",
+      "challenge": "Bank offers had to reach partner websites and apps through one consistent platform.",
+      "approach": "I built React credit card and loan journeys, a shared Kotlin Multiplatform SDK, and backend services for offer distribution.",
+      "result": "The platform supports merchant integrations and qualified lead capture."
+    },
+    {
+      "slug": "ai-chatbot",
+      "name": "Cloud AI Chatbot",
+      "category": "AI · Python · REST API",
+      "intro": "A public chatbot with a command line interface, REST API, and shared Claude client.",
+      "stack": [
+        "Python",
+        "Claude",
+        "FastAPI",
+        "pytest"
+      ],
+      "href": "https://github.com/ashok-kamaraj/ai-engineering-roadmap/tree/main/section-01-llm-and-rag/project-01-ai-chatbot",
+      "challenge": "The command line needed conversation history while each HTTP request could stay independent.",
+      "approach": "A shared client handles messages, errors, and token usage for both entry points.",
+      "result": "Ten automated tests cover the API and client."
+    },
+    {
+      "slug": "portfolio",
+      "name": "Interactive Portfolio",
+      "category": "Web · React · Design",
+      "intro": "An interactive portfolio with a talking-character introduction, developer ID, and skills table.",
+      "stack": [
+        "React",
+        "TypeScript",
+        "GSAP",
+        "Vite"
+      ],
+      "href": "https://github.com/ashok-kamaraj/my-portfolio",
+      "challenge": "Present a moving portrait on a warm editorial page.",
+      "approach": "I combined portrait frames and an opacity mask on a canvas during playback.",
+      "result": "The portfolio includes accessible controls and prerendered project pages."
+    }
+  ],
+  "learning": [
+    [
+      "React architecture",
+      "How to structure production frontends with hooks, Redux Toolkit, and React Router."
+    ],
+    [
+      "Kotlin Multiplatform",
+      "Sharing mobile SDK logic across Android, iOS, and JavaScript targets."
+    ],
+    [
+      "Secure authentication",
+      "Device binding, biometrics, and step-up MFA for banking platforms."
+    ],
+    [
+      "Spring Boot services",
+      "Service boundaries and integration patterns for fintech workloads."
+    ],
+    [
+      "Language model APIs",
+      "How the Claude client handles requests, errors, and token usage."
+    ],
+    [
+      "Agentic AI",
+      "How agents select tools and use their results."
+    ]
+  ],
+  "timeline": [
+    {
+      "label": "Current",
+      "display": "2024",
+      "title": "Team Lead · Ektar Technologies",
+      "text": "I lead three engineers building banking MFA, financial SaaS, React portals, Kotlin Multiplatform SDKs, and Spring Boot services for ten banking clients.",
+      "link": "https://www.linkedin.com/in/ashok-fullstackdeveloper",
+      "action": "View experience"
+    },
+    {
+      "label": "Earlier",
+      "display": "2016",
+      "title": "Team Lead · Sutherland",
+      "text": "I led Android employee services, logistics, remote support, and compliance apps from May 2016 to November 2023.",
+      "link": "https://www.linkedin.com/in/ashok-fullstackdeveloper",
+      "action": "View experience"
+    },
+    {
+      "label": "Start",
+      "display": "2014",
+      "title": "Android Developer · IQcomtech",
+      "text": "I built messaging and media sharing features for Android from November 2014 to May 2016.",
+      "link": "https://www.linkedin.com/in/ashok-fullstackdeveloper",
+      "action": "View experience"
+    },
+    {
+      "label": "Education",
+      "display": "2012",
+      "title": "B.Tech · Information Technology",
+      "text": "Periyar Maniammai University, Thanjavur. I also completed Android Application Development training at Ndot Technologies in 2014.",
+      "link": "https://www.linkedin.com/in/ashok-fullstackdeveloper",
+      "action": "View profile"
+    }
+  ],
+  "milestones": [
+    {
+      "title": "Years of experience",
+      "value": 12,
+      "text": "Production frontend, mobile, and backend software",
+      "link": "https://www.linkedin.com/in/ashok-fullstackdeveloper",
+      "icon": "briefcase"
+    },
+    {
+      "title": "Banking clients",
+      "value": 10,
+      "text": "Clients using the MFA and financial platforms",
+      "link": "https://www.linkedin.com/in/ashok-fullstackdeveloper",
+      "icon": "bank"
+    },
+    {
+      "title": "Engineers led",
+      "value": 3,
+      "text": "Mobile, backend, and platform engineering",
+      "link": "https://www.linkedin.com/in/ashok-fullstackdeveloper",
+      "icon": "team"
+    }
+  ]
+}

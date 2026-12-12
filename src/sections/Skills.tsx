@@ -3,7 +3,7 @@ import { Boxes, Braces, CodeXml, Cpu, FlaskConical, Wrench } from 'lucide-react'
 import { groups, skills, type Group, type Skill } from '../data/portfolio'
 import { SectionTitle } from '../components/SectionTitle'
 
-const symbols = { Backend: Boxes, Frontend: CodeXml, AI: Cpu, Languages: Braces, Tools: Wrench, Testing: FlaskConical }
+const symbols: Record<string, typeof Boxes> = { Backend: Boxes, Frontend: CodeXml, Mobile: CodeXml, AI: Cpu, Languages: Braces, Tools: Wrench, Testing: FlaskConical }
 
 function SkillCell({ item, selected, dim, onPreview, onSelect }: {
   item: Skill, selected: boolean, dim: boolean,
@@ -48,7 +48,7 @@ export function Skills() {
             onSelect={() => { setSelected(item); if (group && item.group !== group) setGroup(null) }} />)}
         </div>
         <div className="skill-detail" aria-live="polite" aria-atomic="true">
-          <div className="tool-icon" key={current.symbol}>
+          <div className="tool-icon" key={current.name}>
             {current.icon ? <img loading="lazy" src={'/assets/icons/' + current.icon + '.svg'} alt="" width="84" height="84" /> : <Icon size={74} strokeWidth={1.4} />}
           </div>
           <div><span className="eyebrow">{current.group}</span>

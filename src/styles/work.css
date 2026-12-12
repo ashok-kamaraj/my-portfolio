@@ -33,11 +33,14 @@
   height: 100%; animation: panel-in .52s ease both;
 }
 @keyframes panel-in { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+@keyframes panel-in-right { from { clip-path: inset(0 0 0 100%); } to { clip-path: inset(0); } }
+.project[data-direction=right] .project-content:not([hidden]) { animation-name: panel-in-right; }
 @media (min-width: 961px) {
   .project[data-open=true] h3 { position: absolute; top: 0; width: 100%; height: 0; }
   .project[data-open=true] h3 button { pointer-events: none; width: 1px; height: 1px; position: absolute; clip-path: inset(50%); overflow: hidden; padding: 0; }
   .project[data-open=true]:has(button:focus-visible) { outline: 3px solid #ad6515; outline-offset: 3px; }
   .project-content:not([hidden]) { width: calc(min(100vw - 2 * var(--gut), var(--container)) - 2 * clamp(68px,7vw,120px) - 28px); }
+  .project[data-direction=right] .project-content:not([hidden]) { margin-left: auto; }
 }
 .project-info { animation: info-in .4s .16s ease both; }
 @keyframes info-in { from { translate: 0 12px; opacity: 0; } }
@@ -52,6 +55,10 @@
   display: grid; place-items: center; width: 100%; height: 100%; min-width: 0; overflow: clip;
   background: #e4e1d5; border-radius: 14px; container-type: inline-size;
 }
+.project-visual { display: flex; flex-direction: column; justify-content: center; width: 82%; min-height: 65%; padding: 9%; color: #f3f0e6; background: #292d40; border-radius: 16px; box-shadow: 0 24px 35px -20px #292d4066; }
+.project-visual-label, .project-visual-stack { font: 400 clamp(10px, 2.5cqw, 16px)/1.5 var(--font-mono); letter-spacing: .06em; }
+.project-visual strong { font-size: clamp(25px, 8cqw, 64px); letter-spacing: -.055em; line-height: 1.04; margin: 12% 0; }
+.project-visual-rule { height: 1px; background: #f3f0e68a; margin-bottom: 8%; }
 .terminal-window {
   width: 84%; color: #f5f2e8; background: #282b3a; border-radius: 12px; overflow: hidden;
   box-shadow: 0 30px 40px -18px #332c2255; font: 400 clamp(12px, 3.5cqw, 19px)/1.7 var(--font-mono);

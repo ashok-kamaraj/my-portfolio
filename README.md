@@ -8,15 +8,15 @@ Use Node 22.12 or later. Run `npm ci` and `npm run dev`. Run `npm run build` for
 
 ## Content
 
-Edit [the portfolio data](src/data/portfolio.ts) for the personal introduction, skills, project descriptions, learning topics, timeline, achievements and links. The skill list includes the tools used to implement this website. A project also needs a matching visual in [Work.tsx](src/sections/Work.tsx).
+Edit [portfolio.json](src/data/portfolio.json) for the personal introduction, contact details, skills, project descriptions, learning topics, experience, achievements and links. The React components read this file through a small typed adapter. Add projects to the `projects` array and run `npm run build` to generate their case-study pages. Skill icons are optional. Use a filename from `public/assets/icons/` for an icon.
 
 The project descriptions and figures use the [public profile](https://github.com/ashok-kamaraj), [chatbot source and tests](https://github.com/ashok-kamaraj/ai-engineering-roadmap/tree/main/section-01-llm-and-rag/project-01-ai-chatbot) and [engineering notes](https://github.com/ashok-kamaraj/ai-engineering-roadmap/blob/main/docs/project-01-ai-chatbot-concepts.md). The profile and counts are a snapshot. Update these when the source material changes.
 
-Contact opens a public GitHub issue. Change `person.contact` and the accompanying text in [Background.tsx](src/sections/Background.tsx) together if adding a private contact channel. Set the canonical and absolute share URLs in `index.html` after choosing a host.
+The résumé supplied the experience, education, personal contact details and banking projects. Contact uses the email address in `person.contact`. Set the canonical and absolute share URLs in `index.html` after choosing a host.
 
 ## Intro film
 
-The web files in `public/assets/character/` are ready to use. The poster is a still from the supplied film. The MP4 stores the character on the left and a matching grayscale mask on the right. [Intro.tsx](src/components/Intro.tsx) composites them during playback. The sound and picture use the same video clock. Speech starts only on request.
+The web files in `public/assets/character/` are ready to use. The poster is a still from the supplied film. The MP4 stores the character on the left and a matching grayscale mask on the right. [Intro.tsx](src/components/Intro.tsx) composites them during playback. The sound and picture use the same video clock. The video stays on its poster until the visitor selects the play control. Playback then starts with sound.
 
 To rebuild the film from the original black-background, 1080 × 1920, 24 fps recording, install FFmpeg with libx264 and libwebp, put it on PATH or set the FFMPEG environment variable to its executable, then run
 
