@@ -38,13 +38,11 @@ function matte(rgb) {
       if (max > min) row.fill(255, min, max + 1)
     }
     if (y < 400) fillSpan(0, width - 1)
-    else if (y < 546) fillSpan(176, 385)
-    else if (y < 721) {
-      fillSpan(165, 408)
-    }
+    // Keep the gaps between the sleeves and waist transparent.
+    else if (y < 721) fillSpan(212, 406)
     else {
-      fillSpan(141, 279)
-      fillSpan(283, 425)
+      fillSpan(171, 309)
+      fillSpan(313, 455)
     }
   }
   // Trim the dark fringe, then feather the contour.
@@ -73,7 +71,8 @@ function matte(rgb) {
   return alpha
 }
 
-const decode = run(['-i', source, '-vf', 'scale=720:1280:flags=lanczos,crop=576:1280',
+// Leave room for the outstretched hand on the left at 1.2 seconds.
+const decode = run(['-i', source, '-vf', 'scale=720:1280:flags=lanczos,crop=576:1280:42:0',
   '-f', 'rawvideo', '-pix_fmt', 'rgb24', 'pipe:1'])
 const encode = run(['-f', 'rawvideo', '-s', '1152x1280', '-pix_fmt', 'rgb24', '-r', '24',
   '-i', 'pipe:0', '-i', source, '-map', '0:v:0', '-map', '1:a:0',
